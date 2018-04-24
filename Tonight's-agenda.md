@@ -33,5 +33,6 @@ optional:
 ## A little bit of code (how to clone a repo, what are some of the typical syntax words, etc.)
 
 ## Where to go from here
+https://sethrobertson.github.io/GitFixUm/fixup.html#unpushed
 
-Remotes
+## Remotes
